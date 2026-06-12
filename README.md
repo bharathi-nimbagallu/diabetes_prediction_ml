@@ -1,20 +1,9 @@
 # Diabetes Prediction using Machine Learning
 
-This project uses the Pima Indians Diabetes Dataset.
+## Accuracy
+- Logistic Regression: 0.7532467532467533
+- Random Forest:  0.7402597402597403
 
-Algorithms Used:
-- Logistic Regression
-- Random Forest
+#Prediction
+- Prediction: [0]
 
-Accuracy:
-- Logistic Regression: XX%
-- Random Forest: XX%
-
-Tools:
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-
-Author:
-Bharathi Nimbagallu
